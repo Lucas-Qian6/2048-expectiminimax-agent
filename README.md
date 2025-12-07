@@ -64,9 +64,9 @@ The evaluation function combines several ideas:
 
 These are combined into a weighted sum:
 
-\\[
+$$
 \text{score}(state) = w_1 \cdot \text{emptyCells} + w_2 \cdot \text{smoothness} + w_3 \cdot \text{monotonicity} + \dots
-\\]
+$$
 
 With the current weights, the agent typically reaches **2048**. Tuning the heuristic (or adding new terms) can likely push it toward more consistent 4096 games.
 
