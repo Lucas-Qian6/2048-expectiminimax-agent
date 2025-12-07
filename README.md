@@ -80,6 +80,8 @@ To watch the agent play:
 python3 GameManager.py
 ```
 
+---
+
 ## Future Improvement
 
 - Better heuristic design (e.g., more sophisticated monotonicity or corner-locking strategies)
